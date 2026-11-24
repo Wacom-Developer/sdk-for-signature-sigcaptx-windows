@@ -209,7 +209,7 @@ Occasionally a SigCaptX background task needs to use the internet, such as when 
 For further samples check Wacom's Developer additional samples, see [https://github.com/Wacom-Developer](https://github.com/Wacom-Developer)
 
 ## Documentation
-For further details on using the SDK see [Wacom Ink SDK for signature documentation](http://developer-docs.wacom.com/sdk-for-signature/) 
+For further details on using the SDK see [Wacom Ink SDK for signature documentation](https://developer-docs.wacom.com/docs/sdk-for-signature/windows/sigcaptx/installation/) 
 
 The API Reference is available directly in the downloaded SDK.
 
